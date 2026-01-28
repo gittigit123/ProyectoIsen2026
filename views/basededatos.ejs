@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<%- include('./partials/head.ejs') %>
+
+<body>
+    <%- include('./partials/nav.ejs') %>
+
+    <div id="basededatos" class="container mt-4">
+
+        <h1>Base de Datos</h1>
+
+        <h2 class="mt-4">Usuarios</h2>
+
+        <table class="table table-bordered">
+            <thead>
+                <tr>
+                    <% if (usuarios.length > 0) { %>
+                        <% Object.keys(usuarios[0]._doc).forEach(key => { %>
+                            <th><%= key %></th>
+                        <% }) %>
+                    <% } else { %>
+                        <th>No hay usuarios</th>
+                    <% } %>
+                </tr>
+            </thead>
+
+            <tbody>
+                <% usuarios.forEach(u => { %>
+                    <tr>
+                        <% Object.keys(u._doc).forEach(key => { %>
+                            <td><%= u[key] %></td>
+                        <% }) %>
+                    </tr>
+                <% }) %>
+            </tbody>
+        </table>
+
+        <h2 class="mt-5">Blogs</h2>
+
+        <table class="table table-bordered">
+            <thead>
+                <tr>
+                    <% if (blogs.length > 0) { %>
+                        <% Object.keys(blogs[0]._doc).forEach(key => { %>
+                            <th><%= key %></th>
+                        <% }) %>
+                    <% } else { %>
+                        <th>No hay blogs</th>
+                    <% } %>
+                </tr>
+            </thead>
+
+            <tbody>
+                <% blogs.forEach(b => { %>
+                    <tr>
+                        <% Object.keys(b._doc).forEach(key => { %>
+                            <td><%= b[key] %></td>
+                        <% }) %>
+                    </tr>
+                <% }) %>
+            </tbody>
+        </table>
+
+    </div>
+
+    <%- include('./partials/footer.ejs') %>
+</body>
+</html>

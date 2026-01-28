@@ -1,0 +1,417 @@
+@import url('https://fonts.googleapis.com/css2?family=Metal+Mania&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    max-width: 1500px;
+    margin: 20px auto;
+    padding: 0 20px;
+    font-family: 'Metal Mania', system-ui;
+    background-color: #ffffff;
+}
+
+h1, h2, h3, a, ul {
+    margin: 0;
+    padding: 0;
+    text-decoration: none;
+    color: #000000;
+}
+
+p {
+    color: #a4a4a4;
+    font-size: 18px;
+    line-height: 1.6em;
+    font-weight: 300;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+    border-bottom: 2px solid #000000;
+    padding-bottom: 15px;
+}
+
+nav .site-title {
+    display: flex;
+    flex-direction: column;
+}
+
+nav .site-title a {
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+nav .site-title p {
+    color: #777;
+    font-weight: 300;
+    font-size: 14px;
+}
+
+nav ul {
+    display: flex;
+    gap: 30px;
+    list-style: none;
+}
+
+nav a {
+    font-size: 14px;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+nav a:hover {
+    color: crimson;
+}
+
+.content {
+    margin: 40px 0 50px 0;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+}
+
+.blogs {
+    display: flex;
+    flex-direction: column;
+}
+
+.blogs h2 {
+    text-transform: uppercase;
+    margin-bottom: 40px;
+    font-size: 24px;
+}
+
+.blog-item {
+    margin: 40px 0;
+    padding-left: 30px;
+    border-left: 6px solid crimson;
+    transition: all 0.3s;
+}
+
+.blog-item a {
+    display: block;
+}
+
+.blog-item a:hover h3 {
+    color: crimson;
+}
+
+.blog-item h3 {
+    color: #000000;
+    margin-bottom: 8px;
+    font-size: 14px;
+    text-transform: capitalize;
+}
+
+.blog-item p {
+    color: #a4a4a4;
+    font-size: 12px;
+}
+
+.blog-item form {
+    display: inline;
+    margin-top: 8px;
+}
+
+.users {
+    display: flex;
+    flex-direction: column;
+}
+
+.users h2 {
+    text-transform: uppercase;
+    margin-bottom: 40px;
+    font-size: 24px;
+}
+
+.user-item {
+    margin: 40px 0;
+    padding-left: 30px;
+    border-left: 6px solid crimson;
+    transition: all 0.3s;
+}
+
+.user-item a {
+    display: block;
+}
+
+.user-item a:hover h3 {
+    color: crimson;
+}
+
+.user-item img {
+    max-width: 80px;
+    height: auto;
+    margin-bottom: 8px;
+}
+
+.user-item h3 {
+    color: #000000;
+    margin-bottom: 8px;
+    font-size: 14px;
+    text-transform: capitalize;
+}
+
+.user-item p {
+    color: #a4a4a4;
+    font-size: 12px;
+}
+
+.user-item form {
+    display: inline;
+    margin-top: 8px;
+}
+
+.create-user, 
+.create-blog, 
+.details, 
+.create-usuarios {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    justify-content: center !important;
+    width: 100% !important;
+    max-width: 600px !important;
+    margin: 60px auto !important;
+    padding: 50px 40px !important;
+    background-color: #f9f9f9 !important;
+    border-radius: 8px !important;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1) !important;
+}
+
+.create-user h1, 
+.create-blog h1, 
+.details h1, 
+.create-usuarios h2 {
+    text-transform: uppercase;
+    font-size: 28px;
+    margin-bottom: 40px;
+    text-align: center;
+    width: 100%;
+}
+
+.create-user form,
+.create-blog form,
+.details form,
+.create-usuarios form {
+    display: flex !important;
+    flex-direction: column !important;
+    width: 100% !important;
+    gap: 15px !important;
+}
+
+.create-usuarios form br {
+    display: none !important;
+}
+
+.create-user label,
+.create-blog label,
+.details label,
+.create-usuarios label {
+    display: block !important;
+    margin-top: 24px !important;
+    margin-bottom: 8px !important;
+    color: #000000 !important;
+    font-weight: bold !important;
+    font-size: 14px !important;
+    text-transform: uppercase !important;
+}
+
+.create-user input,
+.create-user textarea,
+.create-user select,
+.create-blog input,
+.create-blog textarea,
+.create-blog select,
+.details input,
+.details textarea,
+.details select,
+.create-usuarios input,
+.create-usuarios textarea,
+.create-usuarios select {
+    display: block !important;
+    width: 100% !important;
+    padding: 12px !important;
+    border: 1px solid #cccccc !important;
+    border-radius: 4px !important;
+    font-family: 'Metal Mania', system-ui !important;
+    font-size: 14px !important;
+    background-color: #ffffff !important;
+    transition: border-color 0.3s !important;
+    box-sizing: border-box !important;
+    margin: 12px 0 !important;
+}
+
+.create-user input:focus,
+.create-user textarea:focus,
+.create-user select:focus,
+.create-blog input:focus,
+.create-blog textarea:focus,
+.create-blog select:focus,
+.details input:focus,
+.details textarea:focus,
+.details select:focus,
+.create-usuarios input:focus,
+.create-usuarios textarea:focus,
+.create-usuarios select:focus {
+    outline: none !important;
+    border-color: crimson !important;
+    box-shadow: 0 0 4px rgba(220, 20, 60, 0.2) !important;
+}
+
+textarea {
+    height: 120px;
+    resize: vertical;
+    font-family: Arial, sans-serif;
+}
+
+.create-user button,
+.create-blog button,
+.details button,
+.create-usuarios button {
+    margin-top: 30px !important;
+    background: #828282 !important;
+    color: #ffffff !important;
+    padding: 12px 30px !important;
+    border: 0 !important;
+    border-radius: 4px !important;
+    font-size: 1.1em !important;
+    font-family: 'Metal Mania', system-ui !important;
+    cursor: pointer !important;
+    transition: background-color 0.3s !important;
+    align-self: center !important;
+    min-width: 200px !important;
+    text-transform: uppercase !important;
+}
+
+.create-user button:hover,
+.create-blog button:hover,
+.details button:hover,
+.create-usuarios button:hover {
+    background: #6b6b6b !important;
+}
+
+.volver-btn {
+    display: inline-block;
+    margin-top: 30px;
+    margin-bottom: 20px;
+    padding: 12px 30px;
+    background-color: #828282;
+    color: #ffffff;
+    border: none;
+    border-radius: 4px;
+    font-family: 'Metal Mania', system-ui;
+    font-size: 14px;
+    text-transform: uppercase;
+    text-decoration: none;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.volver-btn:hover {
+    background-color: #6b6b6b;
+}
+
+footer {
+    margin-top: 40px;
+    padding: 20px;
+    border-top: 2px solid #2D7BBE;
+    text-align: center;
+    background-color: #2D7BBE;
+}
+
+footer p {
+    margin: 0;
+    padding: 0;
+    color: #ffffff;
+    text-transform: uppercase;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.about {
+    display: block;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.about h2 {
+    text-transform: uppercase;
+    margin-bottom: 40px;
+    font-size: 24px;
+}
+
+.about p {
+    margin-bottom: 20px;
+}
+
+
+#basededatos {
+    width: 100%;
+    margin: 20px auto;
+}
+
+#basededatos h1,
+#basededatos h2 {
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 20px;
+}
+
+#basededatos table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #ffffff;
+    font-family: 'Metal Mania', system-ui;
+}
+
+#basededatos table th,
+#basededatos table td {
+    border: 2px solid #000000;
+    padding: 10px;
+    text-align: left;
+    font-size: 16px;
+}
+
+#basededatos table th {
+    background-color: #e2e2e2;
+    font-weight: bold;
+}
+
+#basededatos table tbody tr:nth-child(odd) {
+    background-color: #f7f7f7;
+}
+
+@media (max-width: 768px) {
+    .content {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    .create-user, 
+    .create-blog, 
+    .details, 
+    .create-usuarios {
+        max-width: 100%;
+        padding: 30px 20px;
+    }
+
+    nav {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav ul {
+        flex-direction: column;
+        gap: 10px;
+    }
+}
+
+

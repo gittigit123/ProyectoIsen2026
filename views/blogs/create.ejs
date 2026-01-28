@@ -1,0 +1,24 @@
+<html lang="es">
+<%- include ('../partials/head.ejs') %>
+  
+
+<body>
+    <%- include ('../partials/nav.ejs') %>
+<div class="create-blog content">
+        <form action="/blog/create" method="POST">
+            <label for="title">Titulo del Blog:</label> 
+           <br>
+            <input type="text" id="title" name="title" required>
+            <br>
+            <label for="snippet">Resumen del Blog:</label>
+           <br>
+            <input type="text" id="snippet" name="snippet" required>
+           <br>
+            <textarea id="body" name="body" required></textarea>
+            <br>
+            <button>Postear</button>
+
+        </form>
+        </div>
+<%- include ('../partials/footer.ejs') %>
+    </body>
